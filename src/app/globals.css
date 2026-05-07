@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 93%;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #ededed;
+    min-height: 100vh;
+  }
+}
